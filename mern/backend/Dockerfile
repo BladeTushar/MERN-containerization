@@ -1,14 +1,7 @@
-FROM node:18.9.1
-
+FROM node:24-alpine 
 WORKDIR /app
-
 COPY package.json .
-
 RUN npm install
-
 COPY . .
-
 EXPOSE 5050
-
-CMD ["npm", "start"]
-
+CMD ["npm","start"]
